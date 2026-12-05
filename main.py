@@ -22,3 +22,4 @@ for i in range(mnts):
     今日价格 = ecom.prc(今日价格, zrs, yzrs)
     yzrs = zrs
     print(f"第{i+1}天,",f"今日价格：{今日价格}",f"今日购买量：{zrs}")
+input("\n模拟结束，请按回车键退出...")
