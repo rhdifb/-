@@ -26,7 +26,7 @@ else:
     print("商家的数量小于1,模拟结果不准确")
 
 for i in range(mnts):
-    if i+1 % 30 == 0:
+    if (i+1) % 30 == 0:
         for j in range(gks):
             顾客列表[j].领工资()
         print("工资已发放")
